@@ -252,4 +252,4 @@ with d_right:
 
 st.divider()
 st.subheader("4. Data Preview")
-st.table(filtered_df.head(20))
+st.markdown(filtered_df.head(20).to_html(index=False), unsafe_allow_html=True)
