@@ -252,4 +252,4 @@ with d_right:
 
 st.divider()
 st.subheader("4. Data Preview")
-st.dataframe(filtered_df.head(20))
+st.table(filtered_df.head(20))
